@@ -1,0 +1,122 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box; /* Garante que o padding não aumente o tamanho dos elementos */
+    font-family: 'poppins', sans-serif; /* Fonte moderna e legível */
+}
+
+html {
+    scroll-behavior: smooth; /* Rolagem suave para links internos */
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* Isso centraliza o logo e o menu verticalmente */
+    background: #333;
+    color: white;
+    padding: 15px 5% ; /* 15px em cima/baixo e 5% nas laterais para não encostar na borda */
+}
+
+h1 {
+    font-size: 2.5rem; /* Tamanho grande para chamar atenção */
+    margin-bottom: 10px; /* Espaço entre o título e o parágrafo */  
+}
+
+h2 {
+    text-align: center;
+    margin-top: 40px;
+    font-family: 'Montserrat', sans-serif; /* Fonte mais impactante para os títulos das seções */
+}
+
+.cta-hero {
+    display: inline-block;
+    margin-top: 25px; /* Mais espaço entre o texto e o botão */
+    padding: 12px 28px;
+    background-color: #ffde59; /* Seu amarelo */
+    color: #333; /* Cinza escuro no texto, melhor que preto puro */
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px; /* Bordas arredondadas leves dão um ar mais moderno */
+    transition: background-color 0.3s ease;
+}
+
+.cta-hero:hover {
+    background-color: #e6c84f; /* Um tom mais escuro no hover */
+}
+
+.hero {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%); /* Gradiente azul profissional */
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+}
+
+.hero-content img {
+    display: block;
+    margin: 20px auto 0; /* Centraliza a imagem e adiciona espaço acima */
+    max-width: 100%; /* Ajuste o tamanho conforme preferir */
+    height: auto; /* Mantém a proporção da imagem */
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #ffde59; /*um amarelo/dourado combina bem com viagens*/
+}
+
+.card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden; /* Garante que a imagem respeite o arredondamento do card */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Efeito de flutuar ao passar o mouse */
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Faz a imagem preencher o espaço sem distorcer */
+}
+
+.card-info {
+    padding: 15px;
+    text-align: center;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none; /* Remove as bolinhas da lista */
+    gap: 25px; /* Cria um espaçamento uniforme entre os itens do menu */
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 0.9rem; /* Diminuir um pouco o tamanho ajuda na elegância */
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffde59; /* Cor do logo quando passar o mouse */
+}
+.grid-destinos {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        padding: 40px;
+    }
+
